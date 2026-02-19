@@ -1,10 +1,12 @@
+[index (6).html](https://github.com/user-attachments/files/25403151/index.6.html)[Uploading ind---
+layout: none
+---
 <!DOCTYPE html>
-<html lang="en">
-<head>
-<meta charset="UTF-8">
+<html lang="en"><head><meta charset="UTF-8">
+
 <meta name="viewport" content="width=1280">
 <title>athleti.co — Marcus Thornton Player Profile</title>
-<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Barlow:wght@400;500;600;700&family=Barlow+Condensed:wght@500;600;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Barlow:wght@400;500;700&family=Barlow+Condensed:wght@400;600;700&display=swap" rel="stylesheet">
 <style>
   :root {
     --bg: #F4F3F0;
@@ -363,16 +365,16 @@
 <nav class="nav">
   <a href="#" class="nav-logo">
     <svg viewBox="0 0 32 32" fill="none">
-      <path d="M16 1L30 10L26 30H6L2 10L16 1Z" fill="#0C2340"/>
-      <circle cx="18" cy="8.5" r="2.5" fill="white"/>
-      <path d="M17 11L13 20" stroke="white" stroke-width="2.2" stroke-linecap="round"/>
-      <path d="M16 13L21 10.5" stroke="white" stroke-width="1.8" stroke-linecap="round"/>
-      <path d="M15.5 14.5L10 16" stroke="white" stroke-width="1.8" stroke-linecap="round"/>
-      <path d="M13.5 19L19 23" stroke="white" stroke-width="2" stroke-linecap="round"/>
-      <path d="M14 18L8 21" stroke="white" stroke-width="2" stroke-linecap="round"/>
-      <path d="M7 10L10 10" stroke="#C8102E" stroke-width="1.2" stroke-linecap="round"/>
-      <path d="M6 13L9.5 13" stroke="#C8102E" stroke-width="1.2" stroke-linecap="round"/>
-      <path d="M7.5 16L9 16" stroke="#C8102E" stroke-width="0.8" stroke-linecap="round"/>
+      <path d="M16 1L30 10L26 30H6L2 10L16 1Z" fill="#0C2340"></path>
+      <circle cx="18" cy="8.5" r="2.5" fill="white"></circle>
+      <path d="M17 11L13 20" stroke="white" stroke-width="2.2" stroke-linecap="round"></path>
+      <path d="M16 13L21 10.5" stroke="white" stroke-width="1.8" stroke-linecap="round"></path>
+      <path d="M15.5 14.5L10 16" stroke="white" stroke-width="1.8" stroke-linecap="round"></path>
+      <path d="M13.5 19L19 23" stroke="white" stroke-width="2" stroke-linecap="round"></path>
+      <path d="M14 18L8 21" stroke="white" stroke-width="2" stroke-linecap="round"></path>
+      <path d="M7 10L10 10" stroke="#C8102E" stroke-width="1.2" stroke-linecap="round"></path>
+      <path d="M6 13L9.5 13" stroke="#C8102E" stroke-width="1.2" stroke-linecap="round"></path>
+      <path d="M7.5 16L9 16" stroke="#C8102E" stroke-width="0.8" stroke-linecap="round"></path>
     </svg>
     athleti<span class="logo-co">.co</span>
   </a>
@@ -387,8 +389,8 @@
   <div class="player-avatar">
     <div class="avatar-badge">96<span class="avatar-badge-sm">▲</span></div>
     <svg class="player-silhouette" viewBox="0 0 80 110" fill="none">
-      <ellipse cx="40" cy="22" rx="16" ry="18" fill="rgba(255,255,255,0.3)"/>
-      <path d="M20 50 Q20 38 40 36 Q60 38 60 50 L62 90 Q62 105 40 108 Q18 105 18 90 Z" fill="rgba(255,255,255,0.2)"/>
+      <ellipse cx="40" cy="22" rx="16" ry="18" fill="rgba(255,255,255,0.3)"></ellipse>
+      <path d="M20 50 Q20 38 40 36 Q60 38 60 50 L62 90 Q62 105 40 108 Q18 105 18 90 Z" fill="rgba(255,255,255,0.2)"></path>
     </svg>
     <div class="avatar-number">11</div>
     <div class="avatar-pos">WR · #11</div>
@@ -404,7 +406,7 @@
     </div>
     <div class="hero-school">
       <span class="school-icon">🏈</span>
-      <div><div class="school-name">Texas A&M University</div><div class="school-conf">SEC · College Station, TX</div></div>
+      <div><div class="school-name">Texas A&amp;M University</div><div class="school-conf">SEC · College Station, TX</div></div>
       <div class="status-badge">Available</div>
     </div>
   </div>
@@ -420,24 +422,24 @@
       <div class="video-player">
         <div class="video-overlay">
           <div class="video-badge">🎬 Highlights</div>
-          <div class="play-btn"><svg viewBox="0 0 20 20"><polygon points="6,3 18,10 6,17"/></svg></div>
-          <div class="video-info"><h4>M. Thornton #11</h4><p>WR · Texas A&M · 65-Yd TD Catch</p></div>
+          <div class="play-btn"><svg viewBox="0 0 20 20"><polygon points="6,3 18,10 6,17"></polygon></svg></div>
+          <div class="video-info"><h4>M. Thornton #11</h4><p>WR · Texas A&amp;M · 65-Yd TD Catch</p></div>
           <div class="video-time">0:00 / 4:32</div>
         </div>
       </div>
       <div class="clip-strip">
-        <div class="clip-thumb"><div class="clip-dot"><svg viewBox="0 0 10 10"><polygon points="3,1 9,5 3,9"/></svg></div><div class="clip-label">65-Yd TD</div></div>
-        <div class="clip-thumb"><div class="clip-dot"><svg viewBox="0 0 10 10"><polygon points="3,1 9,5 3,9"/></svg></div><div class="clip-label">Post Route</div></div>
-        <div class="clip-thumb"><div class="clip-dot"><svg viewBox="0 0 10 10"><polygon points="3,1 9,5 3,9"/></svg></div><div class="clip-label">One-Hand</div></div>
-        <div class="clip-thumb"><div class="clip-dot"><svg viewBox="0 0 10 10"><polygon points="3,1 9,5 3,9"/></svg></div><div class="clip-label">4.29 40-Yd</div></div>
-        <div class="clip-thumb"><div class="clip-dot"><svg viewBox="0 0 10 10"><polygon points="3,1 9,5 3,9"/></svg></div><div class="clip-label">82-Yd Long</div></div>
+        <div class="clip-thumb"><div class="clip-dot"><svg viewBox="0 0 10 10"><polygon points="3,1 9,5 3,9"></polygon></svg></div><div class="clip-label">65-Yd TD</div></div>
+        <div class="clip-thumb"><div class="clip-dot"><svg viewBox="0 0 10 10"><polygon points="3,1 9,5 3,9"></polygon></svg></div><div class="clip-label">Post Route</div></div>
+        <div class="clip-thumb"><div class="clip-dot"><svg viewBox="0 0 10 10"><polygon points="3,1 9,5 3,9"></polygon></svg></div><div class="clip-label">One-Hand</div></div>
+        <div class="clip-thumb"><div class="clip-dot"><svg viewBox="0 0 10 10"><polygon points="3,1 9,5 3,9"></polygon></svg></div><div class="clip-label">4.29 40-Yd</div></div>
+        <div class="clip-thumb"><div class="clip-dot"><svg viewBox="0 0 10 10"><polygon points="3,1 9,5 3,9"></polygon></svg></div><div class="clip-label">82-Yd Long</div></div>
       </div>
     </div>
 
     <div class="card ratings-card">
       <div class="card-label">📊 Player Ratings</div>
       <div class="rating-section">
-        <div class="rating-section-title">Speed & Athleticism</div>
+        <div class="rating-section-title">Speed &amp; Athleticism</div>
         <div class="rating-row"><span class="rating-label">Top Speed</span><div class="rating-bar-wrap"><div class="rating-bar" style="width:95%"></div></div><span class="rating-val">95</span></div>
         <div class="rating-row"><span class="rating-label">Acceleration</span><div class="rating-bar-wrap"><div class="rating-bar" style="width:92%"></div></div><span class="rating-val">92</span></div>
         <div class="rating-row"><span class="rating-label">Agility</span><div class="rating-bar-wrap"><div class="rating-bar" style="width:78%"></div></div><span class="rating-val">78</span></div>
@@ -466,13 +468,13 @@
       <div class="radar-wrap">
         <svg width="180" height="165" viewBox="0 0 240 220">
           <g transform="translate(120,105)">
-            <polygon points="0,-90 83,-35 83,35 0,90 -83,35 -83,-35" fill="none" stroke="#D8D5CE" stroke-width="1"/>
-            <polygon points="0,-60 55,-23 55,23 0,60 -55,23 -55,-23" fill="none" stroke="#ECEAE5" stroke-width="1"/>
-            <polygon points="0,-30 28,-12 28,12 0,30 -28,12 -28,-12" fill="none" stroke="#ECEAE5" stroke-width="1"/>
-            <line x1="0" y1="-90" x2="0" y2="90" stroke="#ECEAE5"/><line x1="-83" y1="-35" x2="83" y2="35" stroke="#ECEAE5"/><line x1="-83" y1="35" x2="83" y2="-35" stroke="#ECEAE5"/>
-            <polygon points="0,-81 75,-28 66,30 0,54 -58,28 -62,-28" fill="var(--radar-fill)" stroke="var(--radar-stroke)" stroke-width="2"/>
-            <circle cx="0" cy="-81" r="3" fill="var(--accent)"/><circle cx="75" cy="-28" r="3" fill="var(--accent)"/><circle cx="66" cy="30" r="3" fill="var(--accent)"/>
-            <circle cx="0" cy="54" r="3" fill="var(--accent)"/><circle cx="-58" cy="28" r="3" fill="var(--accent)"/><circle cx="-62" cy="-28" r="3" fill="var(--accent)"/>
+            <polygon points="0,-90 83,-35 83,35 0,90 -83,35 -83,-35" fill="none" stroke="#D8D5CE" stroke-width="1"></polygon>
+            <polygon points="0,-60 55,-23 55,23 0,60 -55,23 -55,-23" fill="none" stroke="#ECEAE5" stroke-width="1"></polygon>
+            <polygon points="0,-30 28,-12 28,12 0,30 -28,12 -28,-12" fill="none" stroke="#ECEAE5" stroke-width="1"></polygon>
+            <line x1="0" y1="-90" x2="0" y2="90" stroke="#ECEAE5"></line><line x1="-83" y1="-35" x2="83" y2="35" stroke="#ECEAE5"></line><line x1="-83" y1="35" x2="83" y2="-35" stroke="#ECEAE5"></line>
+            <polygon points="0,-81 75,-28 66,30 0,54 -58,28 -62,-28" fill="var(--radar-fill)" stroke="var(--radar-stroke)" stroke-width="2"></polygon>
+            <circle cx="0" cy="-81" r="3" fill="var(--accent)"></circle><circle cx="75" cy="-28" r="3" fill="var(--accent)"></circle><circle cx="66" cy="30" r="3" fill="var(--accent)"></circle>
+            <circle cx="0" cy="54" r="3" fill="var(--accent)"></circle><circle cx="-58" cy="28" r="3" fill="var(--accent)"></circle><circle cx="-62" cy="-28" r="3" fill="var(--accent)"></circle>
           </g>
           <text x="120" y="10" text-anchor="middle" fill="#5C5A54" font-family="Barlow Condensed" font-weight="700" font-size="11">SPEED</text>
           <text x="228" y="78" text-anchor="end" fill="#5C5A54" font-family="Barlow Condensed" font-weight="700" font-size="11">CATCHING</text>
@@ -504,15 +506,15 @@
     <div class="card-label">🏆 Top WR's — Transfer Portal</div>
     <div class="rank-header-row"><span class="rank-subtitle">athleti.co Ratings</span><a href="#" class="rank-see-all">See All →</a></div>
     <ul class="rankings-list">
-      <li class="rank-item rank-gold"><span class="rank-number">1</span><div class="rank-avatar"><svg viewBox="0 0 80 110" fill="none"><ellipse cx="40" cy="22" rx="16" ry="18" fill="#999"/><path d="M20 50 Q20 38 40 36 Q60 38 60 50 L62 90 Q62 105 40 108 Q18 105 18 90 Z" fill="#aaa"/></svg></div><div class="rank-info"><div class="rank-name">Jaylen Brooks <span class="rank-change up">▲2</span></div><div class="rank-detail">Ohio State · Jr · 6'3"</div></div><span class="rank-score">98</span></li>
-      <li class="rank-item rank-silver"><span class="rank-number">2</span><div class="rank-avatar"><svg viewBox="0 0 80 110" fill="none"><ellipse cx="40" cy="22" rx="16" ry="18" fill="#999"/><path d="M20 50 Q20 38 40 36 Q60 38 60 50 L62 90 Q62 105 40 108 Q18 105 18 90 Z" fill="#aaa"/></svg></div><div class="rank-info"><div class="rank-name">DeShawn Carter <span class="rank-change down">▼1</span></div><div class="rank-detail">Alabama · Sr · 6'1"</div></div><span class="rank-score">97</span></li>
+      <li class="rank-item rank-gold"><span class="rank-number">1</span><div class="rank-avatar"><svg viewBox="0 0 80 110" fill="none"><ellipse cx="40" cy="22" rx="16" ry="18" fill="#999"></ellipse><path d="M20 50 Q20 38 40 36 Q60 38 60 50 L62 90 Q62 105 40 108 Q18 105 18 90 Z" fill="#aaa"></path></svg></div><div class="rank-info"><div class="rank-name">Jaylen Brooks <span class="rank-change up">▲2</span></div><div class="rank-detail">Ohio State · Jr · 6'3"</div></div><span class="rank-score">98</span></li>
+      <li class="rank-item rank-silver"><span class="rank-number">2</span><div class="rank-avatar"><svg viewBox="0 0 80 110" fill="none"><ellipse cx="40" cy="22" rx="16" ry="18" fill="#999"></ellipse><path d="M20 50 Q20 38 40 36 Q60 38 60 50 L62 90 Q62 105 40 108 Q18 105 18 90 Z" fill="#aaa"></path></svg></div><div class="rank-info"><div class="rank-name">DeShawn Carter <span class="rank-change down">▼1</span></div><div class="rank-detail">Alabama · Sr · 6'1"</div></div><span class="rank-score">97</span></li>
       <div class="rank-divider"></div>
-      <li class="rank-item current"><span class="rank-number">3</span><div class="rank-avatar"><svg viewBox="0 0 80 110" fill="none"><ellipse cx="40" cy="22" rx="16" ry="18" fill="#999"/><path d="M20 50 Q20 38 40 36 Q60 38 60 50 L62 90 Q62 105 40 108 Q18 105 18 90 Z" fill="#aaa"/></svg></div><div class="rank-info"><div class="rank-name">Marcus Thornton <span class="rank-change up">▲1</span></div><div class="rank-detail">Texas A&M · Jr · 6'2"</div></div><span class="rank-score">96</span></li>
+      <li class="rank-item current"><span class="rank-number">3</span><div class="rank-avatar"><svg viewBox="0 0 80 110" fill="none"><ellipse cx="40" cy="22" rx="16" ry="18" fill="#999"></ellipse><path d="M20 50 Q20 38 40 36 Q60 38 60 50 L62 90 Q62 105 40 108 Q18 105 18 90 Z" fill="#aaa"></path></svg></div><div class="rank-info"><div class="rank-name">Marcus Thornton <span class="rank-change up">▲1</span></div><div class="rank-detail">Texas A&amp;M · Jr · 6'2"</div></div><span class="rank-score">96</span></li>
       <div class="rank-divider"></div>
-      <li class="rank-item"><span class="rank-number">4</span><div class="rank-avatar"><svg viewBox="0 0 80 110" fill="none"><ellipse cx="40" cy="22" rx="16" ry="18" fill="#999"/><path d="M20 50 Q20 38 40 36 Q60 38 60 50 L62 90 Q62 105 40 108 Q18 105 18 90 Z" fill="#aaa"/></svg></div><div class="rank-info"><div class="rank-name">Tre Williams <span class="rank-change same">—</span></div><div class="rank-detail">USC · Jr · 6'0"</div></div><span class="rank-score">94</span></li>
-      <li class="rank-item"><span class="rank-number">5</span><div class="rank-avatar"><svg viewBox="0 0 80 110" fill="none"><ellipse cx="40" cy="22" rx="16" ry="18" fill="#999"/><path d="M20 50 Q20 38 40 36 Q60 38 60 50 L62 90 Q62 105 40 108 Q18 105 18 90 Z" fill="#aaa"/></svg></div><div class="rank-info"><div class="rank-name">KJ Robinson <span class="rank-change up">▲3</span></div><div class="rank-detail">Oregon · So · 6'4"</div></div><span class="rank-score">93</span></li>
-      <li class="rank-item"><span class="rank-number">6</span><div class="rank-avatar"><svg viewBox="0 0 80 110" fill="none"><ellipse cx="40" cy="22" rx="16" ry="18" fill="#999"/><path d="M20 50 Q20 38 40 36 Q60 38 60 50 L62 90 Q62 105 40 108 Q18 105 18 90 Z" fill="#aaa"/></svg></div><div class="rank-info"><div class="rank-name">Amare Jackson <span class="rank-change down">▼2</span></div><div class="rank-detail">Georgia · Jr · 5'11"</div></div><span class="rank-score">91</span></li>
-      <li class="rank-item"><span class="rank-number">7</span><div class="rank-avatar"><svg viewBox="0 0 80 110" fill="none"><ellipse cx="40" cy="22" rx="16" ry="18" fill="#999"/><path d="M20 50 Q20 38 40 36 Q60 38 60 50 L62 90 Q62 105 40 108 Q18 105 18 90 Z" fill="#aaa"/></svg></div><div class="rank-info"><div class="rank-name">Caleb Foster <span class="rank-change up">▲1</span></div><div class="rank-detail">LSU · Sr · 6'2"</div></div><span class="rank-score">90</span></li>
+      <li class="rank-item"><span class="rank-number">4</span><div class="rank-avatar"><svg viewBox="0 0 80 110" fill="none"><ellipse cx="40" cy="22" rx="16" ry="18" fill="#999"></ellipse><path d="M20 50 Q20 38 40 36 Q60 38 60 50 L62 90 Q62 105 40 108 Q18 105 18 90 Z" fill="#aaa"></path></svg></div><div class="rank-info"><div class="rank-name">Tre Williams <span class="rank-change same">—</span></div><div class="rank-detail">USC · Jr · 6'0"</div></div><span class="rank-score">94</span></li>
+      <li class="rank-item"><span class="rank-number">5</span><div class="rank-avatar"><svg viewBox="0 0 80 110" fill="none"><ellipse cx="40" cy="22" rx="16" ry="18" fill="#999"></ellipse><path d="M20 50 Q20 38 40 36 Q60 38 60 50 L62 90 Q62 105 40 108 Q18 105 18 90 Z" fill="#aaa"></path></svg></div><div class="rank-info"><div class="rank-name">KJ Robinson <span class="rank-change up">▲3</span></div><div class="rank-detail">Oregon · So · 6'4"</div></div><span class="rank-score">93</span></li>
+      <li class="rank-item"><span class="rank-number">6</span><div class="rank-avatar"><svg viewBox="0 0 80 110" fill="none"><ellipse cx="40" cy="22" rx="16" ry="18" fill="#999"></ellipse><path d="M20 50 Q20 38 40 36 Q60 38 60 50 L62 90 Q62 105 40 108 Q18 105 18 90 Z" fill="#aaa"></path></svg></div><div class="rank-info"><div class="rank-name">Amare Jackson <span class="rank-change down">▼2</span></div><div class="rank-detail">Georgia · Jr · 5'11"</div></div><span class="rank-score">91</span></li>
+      <li class="rank-item"><span class="rank-number">7</span><div class="rank-avatar"><svg viewBox="0 0 80 110" fill="none"><ellipse cx="40" cy="22" rx="16" ry="18" fill="#999"></ellipse><path d="M20 50 Q20 38 40 36 Q60 38 60 50 L62 90 Q62 105 40 108 Q18 105 18 90 Z" fill="#aaa"></path></svg></div><div class="rank-info"><div class="rank-name">Caleb Foster <span class="rank-change up">▲1</span></div><div class="rank-detail">LSU · Sr · 6'2"</div></div><span class="rank-score">90</span></li>
     </ul>
   </div>
 
@@ -520,8 +522,8 @@
   <div class="col4">
     <div class="card recruit-card">
       <div class="card-label">Recruit This Player</div>
-      <button class="btn-contact"><svg width="10" height="10" viewBox="0 0 16 16" fill="none"><rect x="1" y="3" width="14" height="10" rx="2" stroke="#fff" stroke-width="1.5"/><path d="M1 5l7 4 7-4" stroke="#fff" stroke-width="1.5"/></svg> Contact Player</button>
-      <button class="btn-save"><svg width="10" height="10" viewBox="0 0 16 16" fill="none"><path d="M3 2h10v12l-5-3-5 3V2z" stroke="currentColor" stroke-width="1.5"/></svg> Save Profile</button>
+      <button class="btn-contact"><svg width="10" height="10" viewBox="0 0 16 16" fill="none"><rect x="1" y="3" width="14" height="10" rx="2" stroke="#fff" stroke-width="1.5"></rect><path d="M1 5l7 4 7-4" stroke="#fff" stroke-width="1.5"></path></svg> Contact Player</button>
+      <button class="btn-save"><svg width="10" height="10" viewBox="0 0 16 16" fill="none"><path d="M3 2h10v12l-5-3-5 3V2z" stroke="currentColor" stroke-width="1.5"></path></svg> Save Profile</button>
     </div>
     <div class="card stats-card">
       <div class="card-label">📈 Season Stats</div>
@@ -538,6 +540,6 @@
 
 </div>
 
-</body>
-</html># Player-Profile
-atleti.co player platform
+
+
+</body></html>ex (6).html…]()
